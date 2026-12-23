@@ -1,0 +1,20 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import { Home } from '@/components/home';
+import { docsRoute } from '@/lib/shared';
+---
+
+<Layout title="Sacrilegious Theosis" description="My Digital Garden.">
+  <Home client:load pathname={Astro.url.pathname} params={Astro.params}>
+    <div class="p-4 flex flex-col items-center justify-center text-center flex-1">
+      <h1 class="text-xl font-bold mb-2">Sacrilegious Theosis</h1>
+      <p class="text-fd-muted-foreground mb-4">A search for truth holding nothing sacred enough to be questioned.</p>
+      <a
+        class="text-sm bg-fd-primary text-fd-primary-foreground rounded-full font-medium px-4 py-2.5"
+        href={docsRoute}
+      >
+        Enter Digital Garden
+      </a>
+    </div>
+  </Home>
+</Layout>

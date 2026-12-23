@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+@theme {
+  /* Warm paper, dark text, and blue accents for light mode. */
+  --color-fd-background: #faf8f8;
+  --color-fd-foreground: #000000;
+  --color-fd-muted: #f0eded;
+  --color-fd-muted-foreground: #4e4e4e;
+  --color-fd-popover: #faf8f8;
+  --color-fd-popover-foreground: #000000;
+  --color-fd-card: #f5f2f2;
+  --color-fd-card-foreground: #000000;
+  --color-fd-border: #e5e5e5;
+  --color-fd-primary: #284b63;
+  --color-fd-primary-foreground: #faf8f8;
+  --color-fd-secondary: #e5e5e5;
+  --color-fd-secondary-foreground: #284b63;
+  --color-fd-accent: rgba(143, 159, 169, 0.15);
+  --color-fd-accent-foreground: #284b63;
+  --color-fd-ring: #5383a3;
+  --color-fd-overlay: rgba(0, 0, 0, 0.2);
+}
+
+.dark {
+  /* Blackish surfaces, soft white text, and purple accents. */
+  --color-fd-background: #141414;
+  --color-fd-foreground: #e0dede;
+  --color-fd-muted: #1d1d1d;
+  --color-fd-muted-foreground: #b8b8b8;
+  --color-fd-popover: #1d1d1d;
+  --color-fd-popover-foreground: #eae5ed;
+  --color-fd-card: #1d1d1d;
+  --color-fd-card-foreground: #e0dede;
+  --color-fd-border: #485763;
+  --color-fd-primary: #8670f2;
+  --color-fd-primary-foreground: #141414;
+  --color-fd-secondary: #242424;
+  --color-fd-secondary-foreground: #eae5ed;
+  --color-fd-accent: rgba(134, 112, 242, 0.18);
+  --color-fd-accent-foreground: #9e8df7;
+  --color-fd-ring: #9e8df7;
+  --color-fd-overlay: rgba(0, 0, 0, 0.45);
+}
+
+#nd-sidebar {
+  background-color: var(--color-fd-card);
+}
+
+.dark #nd-sidebar {
+  background-color: var(--color-fd-background);
+  --color-fd-muted: #1d1d1d;
+  --color-fd-secondary: #242424;
+  --color-fd-muted-foreground: #b8b8b8;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+html > body[data-scroll-locked] {
+  margin-right: 0px !important;
+  --removed-body-scroll-bar-size: 0px !important;
+}

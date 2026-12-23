@@ -1,6 +1,6 @@
 import { createGetUrl } from 'fumadocs-core/source';
 
-export const appName = 'SacrilegiousTheosis';
+export const appName = 'Sacrilegious Theosis';
 export const docsRoute = '/docs';
 export const docsImageRoute = '/og/docs';
 

@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "45a6f40ecad01361",
+    "type": "split",
+    "children": [
+      {
+        "id": "316a752f14bfdd34",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "28985c728dc2e8b6",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7fbab44229c5efcf",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ac648ca6dd847ec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "15e8e2d3f03a8d71",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "096e3d2886213ae5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "527e7f3db984c7f8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "df64d9dc4fd8027f",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa07ae2a0fcfe5c0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "151e7ed7ff3ba7c8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1f78045b14babcb6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "66b805d4a3be8a69",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "442444545f696f0d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6797fba90316f7fe",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "28985c728dc2e8b6",
+  "lastOpenFiles": [
+    "dist/docs.md",
+    "dist/llms-full.txt",
+    "dist/llms.txt",
+    "dist/index.html",
+    "dist/og/docs/test/image.webp",
+    "dist/og/docs/test",
+    "dist/og/docs/image.webp",
+    "dist/og/docs/export/image.webp",
+    "dist/docs/book2/2/index.html",
+    "dist/docs/book1/1/index.html",
+    "dist/docs/book2/1/index.html",
+    "dist/docs/book1/2/index.html",
+    "dist/docs/test/index.html",
+    "dist/docs/export/index.html",
+    "dist/docs/book2/2.md",
+    "dist/docs/book2/1.md",
+    "dist/docs/book1/1.md",
+    "dist/docs/book1/2.md",
+    "dist/docs/test.md",
+    "dist/docs/export.md",
+    "dist/death-of-socrates.jpg",
+    "public/death-of-socrates.jpg"
+  ]
+}

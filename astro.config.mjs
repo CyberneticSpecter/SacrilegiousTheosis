@@ -6,6 +6,8 @@ import { satteri } from '@astrojs/markdown-satteri';
 import { citationPlugin } from './src/lib/citation-plugin.ts';
 
 export default defineConfig({
+  site: 'https://cyberneticspecter.github.io',
+  base: '/SacrilegiousTheosis',
   markdown: {
     processor: satteri({
       features: { math: true },

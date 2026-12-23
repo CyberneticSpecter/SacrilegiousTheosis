@@ -1,7 +1,7 @@
 ---
 import Layout from '@/layouts/Layout.astro';
 import { Home } from '@/components/home';
-import { docsRoute } from '@/lib/shared';
+import { docsRoute, withBase } from '@/lib/shared';
 ---
 
 <Layout title="Sacrilegious Theosis" description="My Digital Garden.">
@@ -18,7 +18,7 @@ import { docsRoute } from '@/lib/shared';
 
       <figure class="mt-8 w-full max-w-2xl">
         <img
-          src="/death-of-socrates.jpg"
+          src={withBase('death-of-socrates.jpg')}
           alt="The Death of Socrates (1787) by Jacques-Louis David"
           width={1023}
           height={682}

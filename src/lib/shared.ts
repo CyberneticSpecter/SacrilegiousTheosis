@@ -1,13 +1,17 @@
 import { createGetUrl } from 'fumadocs-core/source';
 
 export const appName = 'Sacrilegious Theosis';
-export const docsRoute = '/docs';
-export const docsImageRoute = '/og/docs';
+// GitHub Pages serves this project repo at /<repo-name>/, so every internal
+// URL is prefixed with Astro's configured base path.
+export const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+export const withBase = (path: string) => `${basePath}/${path.replace(/^\//, '')}`;
 
-// fill this with your actual GitHub info, for example:
+export const docsRoute = withBase('docs');
+export const docsImageRoute = withBase('og/docs');
+
 export const gitConfig = {
-  user: 'fuma-nama',
-  repo: 'fumadocs',
+  user: 'CyberneticSpecter',
+  repo: 'SacrilegiousTheosis',
   branch: 'main',
 };
 

@@ -1,44 +1,46 @@
 ---
-import Layout from '@/layouts/Layout.astro';
-import { Home } from '@/components/home';
-import { docsRoute, withBase } from '@/lib/shared';
+import Layout from "@/layouts/Layout.astro";
+import { Home } from "@/components/home";
+import { docsRoute, withBase } from "@/lib/shared";
 ---
 
 <Layout title="Sacrilegious Theosis" description="My Digital Garden.">
-  <Home client:load pathname={Astro.url.pathname} params={Astro.params}>
-    <div class="p-4 flex flex-col items-center justify-center text-center flex-1">
-      <h1 class="text-xl font-bold mb-2">Sacrilegious Theosis</h1>
-      <p class="text-fd-muted-foreground mb-4">A search for truth holding nothing sacred enough to be questioned.</p>
-      <a
-        class="text-sm bg-fd-primary text-fd-primary-foreground rounded-full font-medium px-4 py-2.5"
-        href={docsRoute}
-      >
-        Enter Digital Garden
-      </a>
-
-      <figure class="mt-8 w-full max-w-2xl">
-        <img
-          src={withBase('death-of-socrates.jpg')}
-          alt="The Death of Socrates (1787) by Jacques-Louis David"
-          width={1023}
-          height={682}
-          loading="lazy"
-          class="w-full rounded-lg border border-fd-border object-cover"
-        />
-        <figcaption class="mt-3 space-y-1 text-left text-xs text-fd-muted-foreground">
-          <p>NYC - Metropolitan Museum of Art - Death of Socrates</p>
-          <p>The Death of Socrates (1787)</p>
-          <p>Jacques-Louis David (French, 1748-1825)</p>
-          <p>
+    <Home client:load pathname={Astro.url.pathname} params={Astro.params}>
+        <div class="p-4 flex flex-col items-center justify-center text-center flex-1">
+            <h1 class="text-xl font-bold mb-2">Sacrilegious Theosis</h1>
+            <p class="text-fd-muted-foreground mb-4">
+                A personal study in philosophy.
+            </p>
             <a
-              class="underline underline-offset-2 hover:text-fd-foreground"
-              href="https://www.flickr.com/photos/70323761@N00/1659482830"
+                class="text-sm bg-fd-primary text-fd-primary-foreground rounded-full font-medium px-4 py-2.5"
+                href={docsRoute}
             >
-              Posted on Flickr by Wally Gobetz
+                Enter Digital Garden
             </a>
-          </p>
-        </figcaption>
-      </figure>
-    </div>
-  </Home>
+
+            <figure class="mt-8 w-full max-w-2xl">
+                <img
+                    src={withBase("death-of-socrates.jpg")}
+                    alt="The Death of Socrates (1787) by Jacques-Louis David"
+                    width={1023}
+                    height={682}
+                    loading="lazy"
+                    class="w-full rounded-lg border border-fd-border object-cover"
+                />
+                <figcaption class="mt-3 space-y-1 text-left text-xs text-fd-muted-foreground">
+                    <p>NYC - Metropolitan Museum of Art - Death of Socrates</p>
+                    <p>The Death of Socrates (1787)</p>
+                    <p>Jacques-Louis David (French, 1748-1825)</p>
+                    <p>
+                        <a
+                            class="underline underline-offset-2 hover:text-fd-foreground"
+                            href="https://www.flickr.com/photos/70323761@N00/1659482830"
+                        >
+                            Posted on Flickr by Wally Gobetz
+                        </a>
+                    </p>
+                </figcaption>
+            </figure>
+        </div>
+    </Home>
 </Layout>

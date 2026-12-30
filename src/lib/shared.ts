@@ -6,6 +6,11 @@ export const appName = 'Sacrilegious Theosis';
 export const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const withBase = (path: string) => `${basePath}/${path.replace(/^\//, '')}`;
 
+// The home page is the base path itself (e.g. /SacrilegiousTheosis/).
+// A bare '/' would resolve to the domain root (https://cyberneticspecter.github.io/),
+// outside this project site.
+export const homeUrl = `${basePath}/`;
+
 export const docsRoute = withBase('docs');
 export const docsImageRoute = withBase('og/docs');
 
